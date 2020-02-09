@@ -3,7 +3,7 @@
 <!-- ############################################################################# -->
 
 <table align="center"><tr><td align="center" width="9999">
-<img src="" align="center" width="250" alt="Project icon">
+<img src="https://media0.giphy.com/media/cjhJupyPxNd5XgqFU0/giphy.gif" align="center" width="500" alt="Project icon">
 
 
 # Mando Discord Bot
