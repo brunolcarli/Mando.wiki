@@ -29,7 +29,7 @@
     + [Tecnologias]() `TO-DO`
 
 - **Comandos**:
-    + [Comandos do bot]() `TO-DO`
+    + [Comandos do bot](https://github.com/brunolcarli/Mando/wiki/Comandos) `TO-DO`
 
 - **Tutoriais**:
     + [Noob Guide]() `TO-DO`
