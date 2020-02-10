@@ -1,0 +1,5 @@
+Mando é um bot que comunica-se diretamente com a API do discord. O fluxo do sistema inicia quando um usuário cadastrado e logado no sistema do discord envia uma mensagem ou comando à um canal cujo Mando possua permissões para receber o sinal enviado. O sinal pode ser uma mensagem qualquer que o agente virtual possa estar realizando um `parsing` e através de algoritmos de processamento de linguagem natural venha a compreender a intenção do sinal ou mesmo um comando direto identificado por um prefixo pré-estabelecido ([ver comandos do Mando](https://github.com/brunolcarli/Mando/wiki/Comandos)).
+
+Os comandos processados pelo Mando poderão ser processados localmente pelo bot ou poderão necessitar a consulta à APIs externas, como ilustrado pelo diagrama abaixo:
+
+![](https://i.ibb.co/0Q52pyH/mando-usecase-diagram.png)
