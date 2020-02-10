@@ -24,7 +24,7 @@
 # Índice
 
 - **Projeto e Sistema**:
-    + [Arquitetura da aplicação]() `TO-DO`
+    + [Arquitetura da aplicação](https://github.com/brunolcarli/Mando/wiki/Arquitetura-da-aplica%C3%A7%C3%A3o)
     + [Modelos de dados]() `TO-DO`
     + [Tecnologias]() `TO-DO`
 
@@ -44,3 +44,4 @@
 | Data | Versão | Descrição | Autor |
 |------------|--------|------------------------------------------------------------------------------------------------|----------------|
 | 09/02/2020 | 0.0 | <ul><li>Cria  Estrutura da Wiki;</li></ul> | Bruno L. Carli |
+| 10/02/2020 | 0.1 | <ul><li>Cria  página de arquitetura;</li></ul> | Bruno L. Carli |
