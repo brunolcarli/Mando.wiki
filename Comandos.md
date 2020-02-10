@@ -18,6 +18,7 @@ Para listar todos os comandos do Mando use o comando `--help`. Para saber mais s
 
 - [ping](#ping)
 - [roll](#roll)
+- [random_meme](#random_meme)
 
 # ping
 
