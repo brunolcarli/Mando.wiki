@@ -51,3 +51,24 @@ Exemplos:
 ```
 --roll
 ```
+
+<hr />
+
+# random_meme
+
+Retorna uma imagem aleatória vinda de uma API externa.
+
+**aliases**:
+- `meme`
+
+Uso:
+
+```
+--random_meme
+```
+
+```
+--meme
+```
+
+<hr />
