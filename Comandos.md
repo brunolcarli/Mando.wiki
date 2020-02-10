@@ -19,6 +19,8 @@ Para listar todos os comandos do Mando use o comando `--help`. Para saber mais s
 - [ping](#ping)
 - [roll](#roll)
 - [random_meme](#random_meme)
+- [quote](#quote)
+- [random_quote](#random_quote)
 
 # ping
 
@@ -73,3 +75,60 @@ Uso:
 ```
 
 <hr />
+
+# quote
+
+Salva uma mensagem.
+
+**aliases**:
+
+- `q`;
+- `sq`;
+- `save_quote`;
+
+**Parâmetros**:
+
+- `message` : `String` : **Obrigatório**
+
+**Uso**:
+
+```
+--quote Melhor ser um guerreiro em um jardim do que jardineiro em uma guerra!
+```
+
+```
+--q This is the way
+```
+
+<hr />
+
+# random_quote
+
+Retorna uma mensagem aleatória do banco de dados.
+
+**aliases**:
+
+- `rq`;
+- `rquotes`;
+
+
+**Uso**:
+
+```
+--random_quote
+```
+
+```
+--rquote
+```
+
+```
+--rq
+```
+
+<hr />
+
+
+Exemplos de uso:
+
+```
